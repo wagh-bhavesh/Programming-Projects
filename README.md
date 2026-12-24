@@ -9,8 +9,8 @@ This project is developed as part of an Agile practical assignment to understand
 
 ## Team Members
 - Bhavesh
-- Student B
-- Student C
+- Saish
+  
 
 ## Tools Used
 - GitHub
